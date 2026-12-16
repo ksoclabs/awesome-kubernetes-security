@@ -52,6 +52,7 @@ A curated list of awesome Kubernetes security resources. Can you dig it?
 - [OWASP Kubernetes Security Cheatsheet](https://cheatsheetseries.owasp.org/cheatsheets/Kubernetes_Security_Cheat_Sheet.html)
 - [Securing Kubernetes Clusters](https://www.cyberark.com/resources/threat-research-blog/securing-kubernetes-clusters-by-eliminating-risky-permissions)
 - [Kubernetes Security : 6 Best Practices for 4C Security Model](https://spacelift.io/blog/kubernetes-security)
+- [Misconfigured by Default: Kubernetes Misconfigurations in the Wild](https://doi.org/10.5281/zenodo.24297704) - Empirical study of misconfiguration prevalence and scanner validity across 16,243 real-world manifests, with an open benchmark of 457 adjudicated findings for evaluating manifest auditors: https://doi.org/10.5281/zenodo.24843938
 
 ## Twitter Accounts
 
