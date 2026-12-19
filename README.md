@@ -30,6 +30,7 @@ A curated list of awesome Kubernetes security resources. Can you dig it?
 - [terrascan](https://github.com/accurics/terrascan) - Detect compliance and security violations across Infrastructure as Code to mitigate risk before provisioning cloud native infrastructure
 - [kyverno](https://github.com/nirmata/kyverno) - Kubernetes Native Policy Management
 - [netchecks](https://github.com/hardbyte/netchecks/) - Tool to validate assumptions about the network
+- [pq-doctor](https://github.com/fakiolinho/pq-doctor) - Post-quantum readiness audit for Kubernetes Services, Ingress, Gateway API and OpenShift Routes; read-only RBAC and Helm CronJob
 - [rakkess](https://github.com/corneliusweig/rakkess) - Review access matrix for Kubernetes server resources
 - [rback](https://github.com/team-soteria/rback) - RBAC in Kubernetes visualizer
 - [red-kube](https://github.com/lightspin-tech/red-kube) - K8S Adversary Emulation Based on kubectl
